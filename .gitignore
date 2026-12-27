@@ -1,0 +1,17 @@
+# Godot 4 local caches, editor overrides and export secrets
+.godot/
+.import/
+export_credentials.cfg
+override.cfg
+/build/
+*.log
+*.pck
+*.exe
+*.pdb
+*.obj
+*.tmp
+*.key
+.env
+.DS_Store
+Thumbs.db
+__pycache__/
